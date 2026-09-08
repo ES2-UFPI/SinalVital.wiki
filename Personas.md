@@ -1,6 +1,6 @@
 # Personas
 
-As três personas atuais do SinalVital.
+As quatro personas atuais do SinalVital.
 
 ## Juscélio
 
@@ -38,4 +38,16 @@ As três personas atuais do SinalVital.
 
 ---
 
-Veja também: [[Objetivos do Produto]] (cruzamento com objetivos de negócio) · [[Visão do Produto]]
+## Ana Beatriz
+
+![Ana Beatriz](images/persona-ana-beatriz.png)
+
+**Perfil:** 29 anos · analista · sem condições crônicas · mora sozinha
+
+**Comportamento:** pesquisa sintomas na internet antes de decidir se procura atendimento · evita ir ao médico à toa · tem receio de perder tempo numa fila · confia mais no sistema quando entende o motivo de uma decisão
+
+**Necessidades:** saber rápido se um sintoma pontual é grave · ser atendida pela ordem de gravidade, não pela ordem de chegada · entender por que foi direcionada para uma especialidade ou profissional específico
+
+---
+
+Veja também: [[Objetivos do Produto]] (cruzamento com objetivos de negócio) · [[Visão do Produto]] · [[Product Backlog]]

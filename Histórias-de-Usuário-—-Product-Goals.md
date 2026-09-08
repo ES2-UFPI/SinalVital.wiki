@@ -2,7 +2,7 @@
 
 Histórias derivadas do cruzamento entre [[Objetivos do Produto]] e [[Personas]], no formato do board de Product Goals do Miro (cada célula tem: rótulo de prioridade, funcionalidade, história de usuário).
 
-> Nota: estas histórias foram escritas com a Ana Beatriz (persona de uma iteração anterior) como uma das personas da matriz de cruzamento original. Ver observação em [[Objetivos do Produto]].
+> Histórias derivadas do cruzamento entre [[Objetivos do Produto]] e [[Personas]] (Ana Beatriz, Raimundo Nonato e Dra. Helena). Juscélio ainda não tem histórias próprias nesta matriz — pode ser adicionado seguindo o mesmo formato.
 
 ---
 

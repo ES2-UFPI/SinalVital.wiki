@@ -30,7 +30,7 @@ Cada célula representa a funcionalidade que melhor conecta aquele objetivo àqu
 | **Dra. Helena** (Médica) | Dashboard de Prontuário Evolutivo | Matching por Demanda | Facilitador de contato |
 | **Ana Beatriz** (29, Analista) | Prontuário Digital Cumulativo | Transparência de Triagem | Triagem Imediata via IA |
 
-> Nota: a persona usada nesta matriz de cruzamento é a Ana Beatriz (de uma iteração anterior das personas). A página [[Personas]] traz as três personas atualmente adotadas pelo projeto (Juscélio, Raimundo Nonato e Dra. Helena) — o cruzamento será revisado para refletir essa troca assim que o Juscélio for incorporado às atividades de priorização.
+> As quatro personas ([[Personas]]) participam do cruzamento — Juscélio ainda não tem uma linha própria na matriz abaixo; ao detalhar suas histórias, adicione uma linha para ele seguindo o mesmo padrão.
 
 Veja as descrições completas de cada funcionalidade e as histórias de usuário derivadas delas em [[Histórias de Usuário — Product Goals]].
 

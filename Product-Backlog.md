@@ -1,11 +1,8 @@
 # Product Backlog
 
-> ⚠️ **Link da planilha:** substitua este texto pelo link real depois de subir a planilha no Google Sheets ou commitar o `.xlsx` no repositório.
-> `[Abrir Product Backlog completo](COLOQUE_O_LINK_AQUI)`
+**[📊 Abrir Product Backlog completo (Google Sheets)](https://docs.google.com/spreadsheets/d/1FPRxxz1a_HhmAWTglqxXoOhr52C2JOh_/edit?usp=sharing&ouid=103143892741123459847&rtpof=true&sd=true)**
 
 10 itens, divididos em 3 épicos, priorizados por negócio e por épico. Todos os itens têm pelo menos uma User Story no formato *Como/Quero/Para*.
-
-> ⚠️ **Nota de consistência:** o item PB-008 usa a persona **Ana Beatriz**, que não faz mais parte do conjunto oficial de personas do projeto ([[Personas]] = Juscélio, Raimundo Nonato e Dra. Helena). Vale revisar esse item e trocar pela persona correspondente (provavelmente Juscélio, já que ambos representam o paciente sem condição crônica grave) antes da entrega final.
 
 ## Resumo por Épico
 
@@ -26,8 +23,8 @@
 | PB-005 | Acompanhamento Médico | Dra. Helena | Triagem Imediata via IA | Alta | MVP | A Fazer |
 | PB-006 | Amenizar Esperas | Raimundo Nonato | Fila por Gravidade | Alta | MVP | A Fazer |
 | PB-007 | Amenizar Esperas | Dra. Helena | Transparência de Triagem | Média | MVP | A Fazer |
-| PB-008 | Amenizar Esperas | ~~Ana Beatriz~~ ⚠️ | Matching por Demanda | Alta | MVP | A Fazer |
-| PB-009 | Facilitar Consultas | ~~Ana Beatriz~~ ⚠️ | Facilitador de Contato | Média | MVP | A Fazer |
+| PB-008 | Amenizar Esperas | Ana Beatriz | Matching por Demanda | Alta | MVP | A Fazer |
+| PB-009 | Facilitar Consultas | Ana Beatriz | Facilitador de Contato | Média | MVP | A Fazer |
 | PB-010 | Facilitar Consultas | Raimundo Nonato | Interface Simplificada | Alta | MVP | A Fazer |
 
 ## Histórias de Usuário completas
