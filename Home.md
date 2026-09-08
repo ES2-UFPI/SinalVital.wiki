@@ -12,10 +12,11 @@ Plataforma de telemedicina com três motores de decisão automatizados: **triage
 - [[Personas]]
 - [[Brainstorming de Funcionalidades]]
 - [[Histórias de Usuário — Product Goals]]
+- [[Product Backlog]]
 
-## Em andamento
+## Pendências
 
-- **Product Backlog** — ainda em elaboração, será publicado assim que estiver fechado.
+- **Product Backlog**: revisar os itens PB-008 e PB-009, que ainda referenciam a persona "Ana Beatriz" (fora do conjunto oficial). Ver detalhes em [[Product Backlog]].
 
 ## Estrutura do repositório
 
