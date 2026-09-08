@@ -1,6 +1,6 @@
 # Product Backlog
 
-**[📊 Abrir Product Backlog completo (Google Sheets)](https://docs.google.com/spreadsheets/d/1FPRxxz1a_HhmAWTglqxXoOhr52C2JOh_/edit?usp=sharing&ouid=103143892741123459847&rtpof=true&sd=true)**
+**[📊 Abrir Product Backlog completo (Google Sheets)](https://docs.google.com/spreadsheets/d/11QHX1Kldw27-TwsYR8OzYhyIYIAIocn0/edit?usp=sharing&ouid=103143892741123459847&rtpof=true&sd=true)**
 
 13 itens, divididos em 3 épicos, priorizados por negócio e por épico. Todos os itens têm pelo menos uma User Story no formato *Como/Quero/Para*.
 
