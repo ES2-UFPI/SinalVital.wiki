@@ -2,15 +2,15 @@
 
 **[📊 Abrir Product Backlog completo (Google Sheets)](https://docs.google.com/spreadsheets/d/1FPRxxz1a_HhmAWTglqxXoOhr52C2JOh_/edit?usp=sharing&ouid=103143892741123459847&rtpof=true&sd=true)**
 
-10 itens, divididos em 3 épicos, priorizados por negócio e por épico. Todos os itens têm pelo menos uma User Story no formato *Como/Quero/Para*.
+13 itens, divididos em 3 épicos, priorizados por negócio e por épico. Todos os itens têm pelo menos uma User Story no formato *Como/Quero/Para*.
 
 ## Resumo por Épico
 
 | Épico / Objetivo | Prioridade do Épico | Itens |
 |---|---|---|
-| Acompanhamento Médico | Alta | 5 |
-| Amenizar Esperas | Média | 3 |
-| Facilitar Consultas | Baixa | 2 |
+| Acompanhamento Médico | Alta | 6 |
+| Amenizar Esperas | Média | 4 |
+| Facilitar Consultas | Baixa | 3 |
 
 ## Itens do Backlog
 
@@ -26,6 +26,9 @@
 | PB-008 | Amenizar Esperas | Ana Beatriz | Matching por Demanda | Alta | MVP | A Fazer |
 | PB-009 | Facilitar Consultas | Ana Beatriz | Facilitador de Contato | Média | MVP | A Fazer |
 | PB-010 | Facilitar Consultas | Raimundo Nonato | Interface Simplificada | Alta | MVP | A Fazer |
+| PB-011 | Acompanhamento Médico | Juscélio | Lembretes de Retorno Periódico | Alta | MVP | A Fazer |
+| PB-012 | Amenizar Esperas | Juscélio | Fila por Gravidade (crônicos) | Média | MVP | A Fazer |
+| PB-013 | Facilitar Consultas | Juscélio | Triagem Imediata via IA | Média | MVP | A Fazer |
 
 ## Histórias de Usuário completas
 
@@ -58,6 +61,15 @@ Como paciente já encaminhada para uma especialidade, quero acessar diretamente 
 
 **PB-010 — Interface Simplificada**
 Como paciente com pouca afinidade tecnológica, quero uma interface simples e objetiva para conseguir utilizar a plataforma sem dificuldade.
+
+**PB-011 — Lembretes de Retorno Periódico**
+Como paciente com condição crônica que exige consulta mensal, quero ser lembrado automaticamente quando estiver na hora do meu retorno, para não interromper meu acompanhamento por esquecimento.
+
+**PB-012 — Fila por Gravidade (crônicos)**
+Como paciente com condição crônica em acompanhamento contínuo, quero ser posicionado na fila conforme a gravidade do meu caso, para não enfrentar filas longas a cada consulta de rotina.
+
+**PB-013 — Triagem Imediata via IA**
+Como paciente familiarizado com tecnologia, quero relatar meus sintomas direto no app e já receber um encaminhamento, para resolver minha consulta sem etapas manuais desnecessárias.
 
 ---
 

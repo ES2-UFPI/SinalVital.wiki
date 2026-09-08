@@ -26,11 +26,10 @@ Cada célula representa a funcionalidade que melhor conecta aquele objetivo àqu
 
 | | Acompanhamento Médico | Amenizar Esperas | Facilitar Consultas |
 |---|---|---|---|
-| **Raimundo Nonato** (65, Cardiopata) | Histórico Clínico Unificado | — | Acessibilidade e Usabilidade |
+| **Raimundo Nonato** (65, Cardiopata) | Histórico Clínico Unificado | Fila por Gravidade | Acessibilidade e Usabilidade |
 | **Dra. Helena** (Médica) | Dashboard de Prontuário Evolutivo | Matching por Demanda | Facilitador de contato |
 | **Ana Beatriz** (29, Analista) | Prontuário Digital Cumulativo | Transparência de Triagem | Triagem Imediata via IA |
-
-> As quatro personas ([[Personas]]) participam do cruzamento — Juscélio ainda não tem uma linha própria na matriz abaixo; ao detalhar suas histórias, adicione uma linha para ele seguindo o mesmo padrão.
+| **Juscélio** (25, condição ocular) | Lembretes de Retorno Periódico | Fila por Gravidade | Triagem Imediata via IA |
 
 Veja as descrições completas de cada funcionalidade e as histórias de usuário derivadas delas em [[Histórias de Usuário — Product Goals]].
 

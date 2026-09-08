@@ -44,6 +44,7 @@ Essas surgiram da atividade de cruzamento (veja [[Objetivos do Produto]]) e já 
 | **Acessibilidade e Usabilidade** | Consultas totalmente online, sem necessidade de deslocamento, com interface simplificada para quem tem pouca afinidade tecnológica. |
 | **Facilitador de Contato** | Consultas a poucos cliques de distância, já que os pacientes chegam encaminhados para a especialidade e diretamente para o médico certo. |
 | **Triagem Imediata via IA** | Plataforma de fácil utilização com modelo de linguagem que interpreta os sintomas relatados em texto livre para classificar a urgência do quadro rapidamente. |
+| **Lembretes de Retorno Periódico** | Notificação automática da próxima consulta de acompanhamento, conforme a periodicidade definida para a condição do paciente, mantendo a continuidade mesmo quando há troca de profissional. |
 
 As histórias de usuário completas (formato *Como/Quero/Para*, com critérios de aceitação) para cada uma dessas estão em [[Histórias de Usuário — Product Goals]].
 
