@@ -14,5 +14,7 @@ Plataforma de telemedicina com três motores de decisão automatizados: **triage
 - [[Histórias de Usuário — Product Goals]]
 - [[Product Backlog]]
 - [[Arquitetura do Software]]
+- [[Arquitetura — Detalhamento dos Módulos]]
+- [[Tutoriais]]
 
 
