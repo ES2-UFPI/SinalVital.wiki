@@ -305,10 +305,10 @@ Depois de gravados, subam os vídeos (YouTube não-listado, Google Drive com lin
 
 | Integrante | Link do vídeo |
 |---|---|
-| Otávio | *(colar aqui)* |
-| Pablo | *(colar aqui)* |
-| Lucas | *(colar aqui)* |
-| Arthur | *(colar aqui)* |
+| Otávio | [Assistir](https://drive.google.com/file/d/1_ljabx5I9GNM5xSaZ2mBClaAbx7fNDKO/view?usp=sharing)|
+| Pablo | *Não fez |
+| Lucas | [Assistir](https://drive.google.com/file/d/17N9_K_WEzf4OfFVoO3iO0ricxYfAYB5L/view?usp=sharing) |
+| Arthur | [Assistir](https://drive.google.com/drive/folders/14LZT4r5rN_m9-l9ULjQ__owf6y5n0NQV?usp=sharing)  |
 
 ---
 
