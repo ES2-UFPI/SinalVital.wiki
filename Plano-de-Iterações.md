@@ -13,19 +13,18 @@
 
 | Casos de Uso | Tarefa | Pontos | Issues | Responsável | Finalizada |
 |---|---|:---:|:---:|---|:---:|
-| Setup e Infraestrutura | [SETUP-01] Estruturar projeto base da API (FastAPI + SQLAlchemy + pytest) | 2 | #1 | Backend | [ ] Sim |
-| PB-010 — Interface Simplificada | [PB010-01] Criar folha de estilos base (CSS) para acessibilidade e alto contraste | 1 | #2 | Frontend | [ ] Sim |
-| PB-010 — Interface Simplificada | [PB010-02] Desenvolver layout simplificado do painel do paciente | 2 | #3 | Frontend | [ ] Sim |
-| PB-010 — Interface Simplificada | [PB010-03] Implementar componentes de feedback visual e alertas de carregamento | 2 | #4 | Frontend | [ ] Sim |
-| PB-001 — Histórico Clínico Unificado | [PB001-01] Modelar entidade Paciente no SQLAlchemy com schemas Pydantic | 2 | #5 | Backend | [ ] Sim |
-| PB-001 — Histórico Clínico Unificado | [PB001-02] Criar endpoint POST /pacientes e script de seed com pacientes demo | 1 | #6 | Backend | [ ] Sim |
-| PB-001 — Histórico Clínico Unificado | [PB001-03] Implementar endpoint GET /pacientes/{id}/historico com testes pytest | 3 | #7 | Backend | [ ] Sim |
-| PB-001 — Histórico Clínico Unificado | [PB001-04] Desenvolver tela de linha do tempo do histórico no painel do paciente | 3 | #8 | Frontend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | [PB005-01] Modelar tabela de Triagem e schemas Pydantic de entrada/saída | 2 | #9 | Backend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | [PB005-02] Implementar padrão Strategy + Factory (Classificador, MockClassificador, Factory) | 3 | #10 | Backend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | [PB005-03] Expandir regras do MockClassificador por palavras-chave com testes pytest | 2 | #11 | Backend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | [PB005-04] Criar endpoint POST /triagens integrado à persistência e testes automatizados | 3 | #12 | Backend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | [PB005-05] Desenvolver formulário de relato de sintomas e card com urgência e aviso SAMU 192 | 3 | #13 | Frontend | [ ] Sim |
+| PB-010 — Interface Simplificada | [PB010-01] Criar folha de estilos base (CSS) | 1 | #2 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-010 — Interface Simplificada | [PB010-02] Desenvolver layout simplificado | 2 | #3 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-010 — Interface Simplificada | [PB010-03] Implementar componentes de feedback | 2 | #4 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-01] Modelar entidade Paciente | 2 | #5 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-02] Criar endpoint POST /pacientes e seed | 1 | #6 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-03] Implementar endpoint GET /pacientes/{id}/historico | 3 | #7 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-04] Desenvolver tela de linha do tempo | 3 | #8 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-01] Modelar tabela de Triagem e schemas | 2 | #9 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-02] Implementar padrão Strategy + Factory | 3 | #10 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-03] Expandir regras do MockClassificador | 2 | #11 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-04] Criar endpoint POST /triagens | 3 | #12 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-05] Desenvolver formulário de sintomas | 3 | #13 | Frontend | <ul><li>- [ ] Sim </li></ul> |
 
 ## Sprint Review
 
