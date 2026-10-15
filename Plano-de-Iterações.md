@@ -5,26 +5,26 @@
 | Tópicos | Informações |
 |---|---|
 | Data de Início | 15/10/2026 |
-| Data de Término | 29/10/2026 |
+| Data de Término | 21/10/2026 |
 | Total de Pontos | 29 pontos |
-| Duração | 15 dias |
+| Duração | 9 dias |
 
 ## História do Sprint
 
 | Casos de Uso | Tarefa | Pontos | Issues | Responsável | Finalizada |
 |---|---|:---:|:---:|---|:---:|
-| PB-010 — Interface Simplificada | [PB010-01] Criar folha de estilos base (CSS) | 1 | #2 | Frontend | <ul><li>- [ ] Sim </li></ul> |
-| PB-010 — Interface Simplificada | [PB010-02] Desenvolver layout simplificado | 2 | #3 | Frontend | <ul><li>- [ ] Sim </li></ul> |
-| PB-010 — Interface Simplificada | [PB010-03] Implementar componentes de feedback | 2 | #4 | Frontend | <ul><li>- [ ] Sim </li></ul> |
-| PB-001 — Histórico Clínico Unificado | [PB001-01] Modelar entidade Paciente | 2 | #5 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-001 — Histórico Clínico Unificado | [PB001-02] Criar endpoint POST /pacientes e seed | 1 | #6 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-001 — Histórico Clínico Unificado | [PB001-03] Implementar endpoint GET /pacientes/{id}/historico | 3 | #7 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-001 — Histórico Clínico Unificado | [PB001-04] Desenvolver tela de linha do tempo | 3 | #8 | Frontend | <ul><li>- [ ] Sim </li></ul> |
-| PB-005 — Triagem Imediata via IA | [PB005-01] Modelar tabela de Triagem e schemas | 2 | #9 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-005 — Triagem Imediata via IA | [PB005-02] Implementar padrão Strategy + Factory | 3 | #10 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-005 — Triagem Imediata via IA | [PB005-03] Expandir regras do MockClassificador | 2 | #11 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-010 — Interface Simplificada | [PB010-01] Criar folha de estilos base (CSS) | 1 | #22 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-010 — Interface Simplificada | [PB010-02] Desenvolver layout simplificado | 2 | #21 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-010 — Interface Simplificada | [PB010-03] Implementar componentes de feedback | 2 | #20 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-01] Modelar entidade Paciente | 2 | #19 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-02] Criar endpoint POST /pacientes e seed | 1 | #18 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-03] Implementar endpoint GET /pacientes/{id}/historico | 3 | #17 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-001 — Histórico Clínico Unificado | [PB001-04] Desenvolver tela de linha do tempo | 3 | #16 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-01] Modelar tabela de Triagem e schemas | 2 | #15 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-02] Implementar padrão Strategy + Factory | 3 | #14 | Backend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-03] Expandir regras do MockClassificador | 2 | #13 | Backend | <ul><li>- [ ] Sim </li></ul> |
 | PB-005 — Triagem Imediata via IA | [PB005-04] Criar endpoint POST /triagens | 3 | #12 | Backend | <ul><li>- [ ] Sim </li></ul> |
-| PB-005 — Triagem Imediata via IA | [PB005-05] Desenvolver formulário de sintomas | 3 | #13 | Frontend | <ul><li>- [ ] Sim </li></ul> |
+| PB-005 — Triagem Imediata via IA | [PB005-05] Desenvolver formulário de sintomas | 3 | #11 | Frontend | <ul><li>- [ ] Sim </li></ul> |
 
 ## Sprint Review
 
@@ -73,4 +73,4 @@
 | PB-008 — Matching por Demanda | Algoritmo de escolha de médico ativo por especialidade e menor carga | - | - | Backend | [ ] Sim |
 | PB-002 — Prontuário Digital Cumulativo | Modelar entidade de evolução clínica e endpoints de gravação do prontuário | - | - | Backend | [ ] Sim |
 | PB-002 — Prontuário Digital Cumulativo | Painel médico da Dra. Helena com formulário de consulta e registro clínico | - | - | Frontend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | Implementar ClaudeClassificador (IA real) via API da Anthropic quando `MODO_IA=real` | 3 | - | Backend | [ ] Sim |
+| PB-005 — Triagem Imediata via IA | Implementar ClaudeClassificador (IA real) via API da Anthropic quando `MODO_IA=real` | - | - | Backend | [ ] Sim |
