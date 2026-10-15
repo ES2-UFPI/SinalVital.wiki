@@ -5,9 +5,9 @@
 | Tópicos | Informações |
 |---|---|
 | Data de Início | 15/10/2026 |
-| Data de Término | 21/10/2026 |
+| Data de Término | 27/10/2026 |
 | Total de Pontos | 29 pontos |
-| Duração | 9 dias |
+| Duração | 12 dias |
 
 ## História do Sprint
 
