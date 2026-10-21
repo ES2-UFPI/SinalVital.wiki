@@ -68,9 +68,12 @@
 
 | Casos de Uso | Tarefa | Pontos | Issues | Responsável | Finalizada |
 |---|---|:---:|:---:|---|:---:|
-| PB-006 — Fila por Gravidade | Implementar Motor de Priorização calculando score por gravidade e tempo | - | - | Backend | [ ] Sim |
-| PB-006 — Fila por Gravidade | Tela de visualização da fila reordenada dinamicamente | - | - | Frontend | [ ] Sim |
-| PB-008 — Matching por Demanda | Algoritmo de escolha de médico ativo por especialidade e menor carga | - | - | Backend | [ ] Sim |
-| PB-002 — Prontuário Digital Cumulativo | Modelar entidade de evolução clínica e endpoints de gravação do prontuário | - | - | Backend | [ ] Sim |
-| PB-002 — Prontuário Digital Cumulativo | Painel médico da Dra. Helena com formulário de consulta e registro clínico | - | - | Frontend | [ ] Sim |
-| PB-005 — Triagem Imediata via IA | Implementar ClaudeClassificador (IA real) via API da Anthropic quando `MODO_IA=real` | - | - | Backend | [ ] Sim |
+| PB-008 — Matching por Demanda | [008-01] Modelar tabela `Medico` no SQLAlchemy, criar `GET /medicos` e popular médicos no `seed.py` | - | #2 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-008 — Matching por Demanda | [008-02] Implementar `escolherMedico()` por especialidade e menor carga no `MotorPriorizacao` com testes pytest | - | #2 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-01] Modelar tabela `ItemFila` (com vínculo para `Paciente`, `Triagem` e `Medico`) e schemas Pydantic | - | #1 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-02] Implementar `calcularScore()` por urgência e tempo de espera no `MotorPriorizacao` com testes pytest | - | #1 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-03] Criar endpoints da fila (`POST /fila`, `GET /fila` ordenado por score) integrados ao Matching | - | #1 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-006 / PB-008 — Fila e Matching | [006-04] Desenvolver tela de visualização da fila dinâmica exibindo score de prioridade e médico alocado | - | #1, #2 | Frontend | <ul><li>[ ] Sim</li></ul> |
+| PB-002 — Prontuário Digital Cumulativo | [002-01] Modelar entidade de consulta/evolução clínica e endpoint de gravação no prontuário e histórico | - | #7 | Backend | <ul><li>[ ] Sim</li></ul> |
+| PB-002 — Prontuário Digital Cumulativo | [002-02] Desenvolver painel médico da Dra. Helena com formulário de atendimento e registro clínico | -| #7 | Frontend | <ul><li>[ ] Sim</li></ul> |
+| PB-005 — Triagem Imediata via IA (Claude) | [005-06] Implementar `ClaudeClassificador` via API da Anthropic (`MODO_IA=real`) com fallback seguro e testes | - | #3 | Backend | <ul><li>[ ] Sim</li></ul> |
