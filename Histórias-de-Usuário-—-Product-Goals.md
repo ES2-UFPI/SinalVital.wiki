@@ -1,4 +1,3 @@
-# Histórias de Usuário — Product Goals
 
 Histórias derivadas do cruzamento entre [[Objetivos do Produto]] e [[Personas]] (Juscélio, Raimundo Nonato, Dra. Helena e Ana Beatriz), contendo a descrição funcional e os critérios de aceitação verificáveis para implementação.
 
