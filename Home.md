@@ -16,5 +16,6 @@ Plataforma de telemedicina com três motores de decisão automatizados: **triage
 - [[Arquitetura do Software]]
 - [[Arquitetura — Detalhamento dos Módulos]]
 - [[Tutoriais]]
+- [[Plano de Iterações]]
 
 
