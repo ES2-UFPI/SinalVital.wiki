@@ -6,7 +6,7 @@
 |---|---|
 | Data de Início | 15/10/2026 |
 | Data de Término | 27/10/2026 |
-| Total de Pontos | 29 pontos¹ |
+| Total de Pontos | 27 pontos¹ |
 | Duração | 12 dias |
 
 ¹ Soma dos pontos das 12 tarefas da tabela abaixo. O planejamento inicial (versão de 14/10) informava 29 pontos, mas a soma das tarefas já era 27; por isso o total foi corrigido.
