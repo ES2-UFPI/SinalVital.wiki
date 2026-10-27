@@ -66,6 +66,7 @@ Todas as 12 tarefas planejadas foram entregues e integradas na branch `dev` (mar
 ### Ações
 - Definir **um** vocabulário oficial de urgência (os níveis da Wiki) e derivar qualquer cor a partir dele, eliminando o classificador duplicado.
 - Exigir a revisão de ao menos um colega antes de mesclar PRs na `dev`.
+- Fazer a atribuição de cada commit com sua respectiva issue alvo (rastreabilidade).
 - Atualizar README e Wiki sempre que um endpoint ou contrato mudar.
 - Reduzir o tamanho mínimo do relato para 3 caracteres.
 - Registrar a limitação de ausência de autenticação e planejar o controle de acesso aos dados de saúde.
