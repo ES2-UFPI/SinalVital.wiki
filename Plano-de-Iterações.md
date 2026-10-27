@@ -47,7 +47,7 @@ Todas as 12 tarefas planejadas foram entregues e integradas na branch `dev` (mar
 - **Histórico em linha do tempo** (`GET /pacientes/{id}/historico`) e a tela correspondente.
 - **Interface acessível** em HTML/CSS/JS puro: A+/A−, alto contraste, atalhos de sintomas, modal de carregamento e banners de sucesso/erro.
 - **Qualidade:** 94 testes automatizados (pytest) passando, com 95% de cobertura em `app/`.
-- **Release:** v0.1.0 — *(link a inserir após a publicação)*.
+- **Release:** v0.1.0 — *https://github.com/ES2-UFPI/SinalVital/releases/tag/v0.1.0*.
 
 **Desvios e débitos técnicos transferidos para a próxima iteração**
 - O endpoint de triagem implementado é `POST /pacientes/{id}/triagens` com corpo `{relato, estrategia}`; a arquitetura previa `POST /triagens` com `{texto_sintomas}`.
