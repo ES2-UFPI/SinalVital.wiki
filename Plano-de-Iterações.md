@@ -91,9 +91,9 @@ Pontuação total da equipe: **4 pontos** (um por integrante). Quando todos trab
 
 | Tópicos | Informações |
 |---|---|
-| Data de Início | --/10/2026 |
-| Data de Término | --/11/2026 |
-| Total de Pontos | A estimar |
+| Data de Início | 05/10/2026 |
+| Data de Término | 17/11/2026 |
+| Total de Pontos | 27 |
 | Duração | 12 dias |
 
 ## História do Sprint
