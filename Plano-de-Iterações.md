@@ -100,16 +100,16 @@ Pontuação total da equipe: **4 pontos** (um por integrante). Quando todos trab
  
 | Casos de Uso | Tarefa | Pontos | Issues | Responsável | Finalizada |
 |---|---|:---:|:---:|---|:---:|
-| PB-008 — Matching por Demanda | [008-01] Modelar tabela `Medico`, criar `GET /medicos` e popular médicos no `seed.py` | 2 | #2 | Backend — Pablo | <ul><li>[ ] Sim</li></ul> |
-| PB-008 — Matching por Demanda | [008-02] Implementar `escolherMedico()` por especialidade e menor carga no `MotorPriorizacao` (TDD) | 3 | #2 | Backend — Pablo | <ul><li>[ ] Sim</li></ul> |
-| PB-006 — Fila por Gravidade | [006-01] Modelar tabela `ItemFila` (vínculo com `Paciente`, `Triagem` e `Medico`) e schemas Pydantic | 2 | #1 | Backend — Lucas | <ul><li>[ ] Sim</li></ul> |
-| PB-006 — Fila por Gravidade | [006-02] Implementar `calcularScore()` por urgência e tempo de espera no `MotorPriorizacao` (TDD) | 3 | #1 | Backend — Otávio | <ul><li>[ ] Sim</li></ul> |
-| PB-006 — Fila por Gravidade | [006-03] Criar endpoints da fila (`POST /fila`, `GET /fila` ordenado por score) integrados ao Matching | 3 | #1 | Backend — Lucas | <ul><li>[ ] Sim</li></ul> |
-| PB-006 / PB-008 — Fila e Matching | [006-04] Desenvolver tela da fila dinâmica com score, posição, motivo do encaminhamento e médico alocado | 3 | #1, #2 | Frontend — Lucas | <ul><li>[ ] Sim</li></ul> |
-| PB-002 — Prontuário Digital Cumulativo | [002-01] Modelar a consulta/evolução clínica e criar o endpoint de gravação que alimenta o histórico (TDD) | 3 | #7 | Backend — Arthur | <ul><li>[ ] Sim</li></ul> |
-| PB-002 — Prontuário Digital Cumulativo | [002-02] Desenvolver o painel médico da Dra. Helena com formulário de atendimento e registro clínico | 3 | #7 | Frontend — Arthur | <ul><li>[ ] Sim</li></ul> |
-| PB-005 — Triagem Imediata via IA (Claude) | [005-06] Implementar `ClaudeClassificador` via API da Anthropic (`MODO_IA=real`) com fallback seguro (TDD) | 3 | #3 | Backend — Otávio | <ul><li>[ ] Sim</li></ul> |
-| Integração Contínua | [CI-01] Criar workflow do GitHub Actions que roda o `pytest` a cada PR e push na `dev` e exibir o status no README | 2 | #38 | DevOps — Pablo | <ul><li>[ ] Sim</li></ul> |
+| PB-008 — Matching por Demanda | [008-01] Modelar tabela `Medico`, criar `GET /medicos` e popular médicos no `seed.py` | 2 | #40 | Backend — Pablo | <ul><li>[ ] Sim</li></ul> |
+| PB-008 — Matching por Demanda | [008-02] Implementar `escolherMedico()` por especialidade e menor carga no `MotorPriorizacao` (TDD) | 3 | #41 | Backend — Pablo | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-01] Modelar tabela `ItemFila` (vínculo com `Paciente`, `Triagem` e `Medico`) e schemas Pydantic | 2 | #42 | Backend — Lucas | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-02] Implementar `calcularScore()` por urgência e tempo de espera no `MotorPriorizacao` (TDD) | 3 | #43 | Backend — Otávio | <ul><li>[ ] Sim</li></ul> |
+| PB-006 — Fila por Gravidade | [006-03] Criar endpoints da fila (`POST /fila`, `GET /fila` ordenado por score) integrados ao Matching | 3 | #44 | Backend — Lucas | <ul><li>[ ] Sim</li></ul> |
+| PB-006 / PB-008 — Fila e Matching | [006-04] Desenvolver tela da fila dinâmica com score, posição, motivo do encaminhamento e médico alocado | 3 | #45 | Frontend — Lucas | <ul><li>[ ] Sim</li></ul> |
+| PB-002 — Prontuário Digital Cumulativo | [002-01] Modelar a consulta/evolução clínica e criar o endpoint de gravação que alimenta o histórico (TDD) | 3 | #46 | Backend — Arthur | <ul><li>[ ] Sim</li></ul> |
+| PB-002 — Prontuário Digital Cumulativo | [002-02] Desenvolver o painel médico da Dra. Helena com formulário de atendimento e registro clínico | 3 | #47 | Frontend — Arthur | <ul><li>[ ] Sim</li></ul> |
+| PB-005 — Triagem Imediata via IA (Claude) | [005-06] Implementar `ClaudeClassificador` via API da Anthropic (`MODO_IA=real`) com fallback seguro (TDD) | 3 | #48 | Backend — Otávio | <ul><li>[ ] Sim</li></ul> |
+| Integração Contínua | [CI-01] Criar workflow do GitHub Actions que roda o `pytest` a cada PR e push na `dev` e exibir o status no README | 2 | #39 | DevOps — Pablo | <ul><li>[ ] Sim</li></ul> |
  
 ## Sprint Review
  
