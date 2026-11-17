@@ -18,4 +18,7 @@ Plataforma de telemedicina com três motores de decisão automatizados: **triage
 - [[Tutoriais]]
 - [[Plano de Iterações]]
 
+## Atalhos para as iterações
 
+- [Iteração 1 — 15/10 a 27/10/2026](https://github.com/ES2-UFPI/SinalVital/wiki/Plano-de-Itera%C3%A7%C3%B5es#iteração-1)
+- [Iteração 2 — 05/11 a 17/11/2026](https://github.com/ES2-UFPI/SinalVital/wiki/Plano-de-Itera%C3%A7%C3%B5es#iteração-2)
