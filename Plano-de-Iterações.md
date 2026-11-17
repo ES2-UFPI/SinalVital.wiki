@@ -104,7 +104,7 @@ Pontuação total da equipe: **4 pontos** (um por integrante). Quando todos trab
 | PB-002 — Prontuário Digital Cumulativo | [002-01] Modelar a consulta/evolução clínica e criar o endpoint de gravação que alimenta o histórico (TDD) | 3 | #46 | Backend — Arthur | <ul><li>[x] Sim</li></ul> |
 | PB-002 — Prontuário Digital Cumulativo | [002-02] Desenvolver o painel médico da Dra. Helena com formulário de atendimento e registro clínico | 3 | #47 | Frontend — Arthur | <ul><li>[x] Sim</li></ul> |
 | PB-005 — Triagem Imediata via IA (Claude) | [005-06] Implementar `ClaudeClassificador` via API da Anthropic (`MODO_IA=real`) com fallback seguro (TDD) | 3 | #48 | Backend — Otávio | <ul><li>[x] Sim</li></ul> |
-| Integração Contínua | [CI-01] Criar workflow do GitHub Actions que roda o `pytest` a cada PR e push na `dev` e exibir o status no README | 2 | #39 | DevOps — Pablo | <ul><li>[x] Sim</li></ul> |
+| Integração Contínua | [CI-01] Criar workflow do GitHub Actions que roda o `pytest` a cada PR e push na `dev` e exibir o status no README | 2 | #39 | Backend — Pablo | <ul><li>[x] Sim</li></ul> |
  
 ## Sprint Review
  
