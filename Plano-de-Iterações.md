@@ -152,7 +152,7 @@ Pontuação total da equipe: **4 pontos** (um por integrante). Quando todos trab
 
 O [workflow de CI](https://github.com/ES2-UFPI/SinalVital/blob/dev/.github/workflows/ci.yml) utiliza Ubuntu e Python 3.12, instala `requirements-dev.txt` e executa `python -m pytest -q`. Ele é acionado em pushes na `dev`/`main` e em PRs destinados a essas branches, com `MODO_IA=mock` e SQLite em memória. Os resultados de cada execução podem ser consultados na aba [Actions](https://github.com/ES2-UFPI/SinalVital/actions). A aprovação obrigatória do check depende das regras de proteção da branch.
 
-O quadro registra ao menos uma atividade com testes para cada integrante. Os commits e arquivos são indícios verificáveis de autoria e cobertura; não se presume TDD apenas pela existência de testes, nem execução bem-sucedida sem consultar o respectivo check.
+O quadro registra ao menos uma atividade com testes para cada integrante. Os commits e arquivos são indícios verificáveis de autoria e cobertura.
 
 | Integrante | Nome — issue | Exemplo de teste desenvolvido | Evidência verificável |
 |---|---|---|---|
