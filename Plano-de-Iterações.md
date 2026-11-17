@@ -1,7 +1,7 @@
 ## Navegação
 
-- [Iteração 1 — 15/10 a 27/10/2026](#iteração-1)
-- [Iteração 2 — 05/11 a 17/11/2026](#iteração-2)
+- [Iteração 1 — 15/10 a 27/10/2026](#user-content-itera%C3%A7%C3%A3o-1)
+- [Iteração 2 — 05/11 a 17/11/2026](#user-content-itera%C3%A7%C3%A3o-2)
 
 ---
 
