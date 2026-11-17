@@ -126,8 +126,6 @@ As dez tarefas planejadas foram implementadas e integradas, abrangendo matching,
 | Integração contínua | Instalação das dependências e execução automatizada do pytest em pushes e PRs para `dev` e `main`. | [#39](https://github.com/ES2-UFPI/SinalVital/issues/39), [PR #50](https://github.com/ES2-UFPI/SinalVital/pull/50), [PR #60](https://github.com/ES2-UFPI/SinalVital/pull/60) |
 
 **Versão da entrega:** tag [v0.2.0](https://github.com/ES2-UFPI/SinalVital/tree/v0.2.0), com integração da entrega no [PR #65](https://github.com/ES2-UFPI/SinalVital/pull/65). A página de release correspondente, quando publicada, é [v0.2.0](https://github.com/ES2-UFPI/SinalVital/releases/tag/v0.2.0).
-
-**Limitações para continuidade:** a seleção do médico, isoladamente, não reserva vagas; a integração deve controlar a carga no momento da alocação. Os testes de estrutura HTML/JavaScript e de API não substituem a validação das interações no navegador. Credenciais da IA real devem permanecer fora do repositório; o CI usa modo mock.
  
 ## Sprint Retrospective
  
