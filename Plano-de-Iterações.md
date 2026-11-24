@@ -274,9 +274,7 @@ Os links de **código e testes** acima mostram o estado entregue na `v1.0.0`. O 
 
 **Recorte da iteração:** nem todos esses padrões foram criados na Iteração 3. Os PRs #28 e #30 pertencem à Iteração 1, o PR #57 à Iteração 2 e o PR #88 à Iteração 3. A seção documenta os padrões **efetivamente presentes no produto entregue**, preservando a origem de cada implementação.
 
-**Como verificar:** abra primeiro o código da release para localizar a estrutura e as chamadas descritas; consulte o teste para conferir o comportamento; depois abra o PR e o commit para acompanhar a mudança que introduziu a implementação. O teste comprova o comportamento exercitado, enquanto o código permite avaliar a aplicação do padrão.
 
-**Exemplo para explicar na apresentação:** ao enviar um relato, a rota recebe a solicitação e utiliza o serviço de triagem. A fábrica escolhe o classificador, a estratégia executa a classificação e o repositório persiste o resultado. A resposta segue um contrato definido. Assim, cada padrão pode ser identificado pela responsabilidade que exerce e pelas chamadas efetivas entre os componentes, além do nome das classes.
 
 ## Sprint Retrospective
 
